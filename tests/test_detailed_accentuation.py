@@ -116,7 +116,3 @@ class TestAccentuateDetailed(unittest.TestCase):
         classified = [(wa.word, wa.source, wa.is_homograph) for wa in result]
 
         self.assertEqual(classified, expected)
-
-
-if __name__ == "__main__":
-    unittest.main()
